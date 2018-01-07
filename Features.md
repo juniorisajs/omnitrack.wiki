@@ -2,29 +2,35 @@
 ### Done
 #### 2D map
 * Plot the star systems on a 2D map
+#### Log Star System
+##### User input
+* Galactic Coordinates
+* Original name
+* PC name 
+* PC discovered by ...
+* PS4 name
+* PS4 discovered by ...
+* Region name
+* Galaxy (select in list)
+* Spectral Class
+* Planets Count
+* Moons Count
+* Economy (select in list)
+* Wealth (select in list)
+* Conflict (select in list)
+* Lifeforms (select in list)
+* Sell %
+* Buy %
+
+##### Data inferred (automatically)
+* Portal Address
+* Distance to center
+* Star color
+* Economy type
+* Wealth level (1,2,3)
+* Conflict level (1,2,3)
 
 ### Work in Process
-#### Log star system
- * Original name
- * Current name
- * Galactic coordinates
- * Portal coordinate
- * Region
- * Galaxy (list)
- * Spectral class
- * Star color (infer from spectral class)
- * Distance to center (infer from galactic coordinates)
- * Number of planets
- * Number of moons
- * Faction (list)
- * Economy (list)
- * Wealth (list)
- * Conflict (list)
- * Discovered by
- * Game mode (list)
- * Platform (list)
- * Release (list)
-
 #### 3D map
 * Plot the star system on a 3D map
 
